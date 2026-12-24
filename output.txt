@@ -1,0 +1,27 @@
+==============================
+Stall: Tilapia Stall
+Owner: Ekai
+Town:  Kalokol
+Phone: Not available
+==============================
+7 kg: KES 1750
+10 kg (before discount: KES 2500): KES 2250
+
+--- Price List (1 kg to 12 kg) ---
+1 kg: KES 250
+2 kg: KES 500
+3 kg: KES 750
+4 kg: KES 1000
+5 kg: KES 1250
+6 kg: KES 1500
+7 kg: KES 1750
+8 kg: KES 2000
+9 kg: KES 2250
+10 kg: KES 2250
+11 kg: KES 2750
+12 kg: KES 3000
+
+Today's sales (14 kg): KES 3500
+Market advice: Great day!
+
+Solar panel savings: 8 weeks to reach KES 12000
